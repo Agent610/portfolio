@@ -3,77 +3,133 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About</title>
-    <link rel="stylesheet" href="../css/styles.css" />
+    <title>About Devin Bhavsar</title>
+    <meta
+      name="description"
+      content="About Devin Bhavsar, a junior software engineer who builds full-stack web applications."
+    />
+    <meta property="og:title" content="About Devin Bhavsar" />
+    <meta
+      property="og:description"
+      content="About Devin Bhavsar, a junior software engineer who builds full-stack web applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://portfolio-six-lyart-83.vercel.app/images/professional-pic.jpeg"
+    />
+    <meta name="theme-color" content="#0f4a41" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <div class="navbar">
-        <div class="logo">Devin Bhavsar</div>
-        <nav class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="index.html">Devin Bhavsar</a>
+        <nav class="site-nav" aria-label="Main">
           <a href="projects.html">Projects</a>
           <a href="experience.html">Experience</a>
-          <a href="documents.html">Documents</a>
+          <a href="about.html" aria-current="page">About</a>
+          <a href="documents.html">Resume</a>
           <a href="contact.html">Contact</a>
         </nav>
       </div>
     </header>
 
-    <main>
-      <h1>About Me</h1>
+    <main id="main">
+      <div class="wrap page-head">
+        <h1>About me</h1>
+        <p class="lede">
+          I'm a junior software engineer who builds full-stack web applications.
+          I like solving technical problems and making software that is
+          maintainable, responsive and useful.
+        </p>
+      </div>
 
-      <h2>What I'm Currently Learning</h2>
-      <ul>
-        <li>Python fundamentals for backend and data processing</li>
-        <li>Machine Learning fundamentals</li>
-        <li>Applying AI concepts to real-world applications</li>
-      </ul>
+      <div class="wrap about">
+        <div class="prose">
+          <p>
+            Most of my work is in React, TypeScript, Node.js, Express and
+            MongoDB. I enjoy both halves of the job: building responsive
+            interfaces and designing the services behind them.
+          </p>
+          <p>
+            I trained through TripleTen's software engineering program, with
+            more than 1,000 hours of hands-on work in full-stack development,
+            API design and authentication. I now volunteer there as a tutor,
+            helping students debug their code and think through architecture.
+          </p>
 
-      <p>
-        I'm a Junior Software Engineer with hands-on experience building
-        full-stack web applications and developing both frontend and backend
-        solutions. I enjoy solving technical problems, learning new
-        technologies, and building software that is maintainable, responsive,
-        and useful.
-      </p>
+          <h2>What I'm looking for</h2>
+          <p>
+            A junior or full-stack software engineer role on a team where I can
+            contribute, keep learning and grow as an engineer.
+          </p>
 
-      <p>
-        I build full-stack web applications using
-        <strong>React, TypeScript, Node.js, Express, and MongoDB</strong>. I
-        enjoy creating responsive user interfaces, designing backend services,
-        and writing clean, maintainable code.
-      </p>
+          <h2>What I'm learning now</h2>
+          <p>
+            Python for backend work and data processing, along with machine
+            learning fundamentals. My goal is to apply AI to real-world
+            applications.
+          </p>
 
-      <p>
-        I’m currently seeking <strong>Junior Software Engineer</strong> and
-        <strong>Full-Stack Software Engineer</strong>
-        opportunities where I can contribute to a development team, continue
-        learning, and grow as an engineer.
-      </p>
+          <h2>Outside of coding</h2>
+          <p>
+            I value strong relationships and teamwork. Trust, communication and
+            support are important in everyday life, and they are just as
+            important on an effective engineering team.
+          </p>
+        </div>
+        <img
+          src="images/siblings-pic.JPG"
+          width="642"
+          height="1142"
+          loading="lazy"
+          alt="Devin with Caroline and Nayara outdoors"
+        />
+      </div>
 
-      <p>
-        I'm also expanding my skill set into
-        <strong>Python and Artificial Intelligence</strong>, with a focus on
-        understanding how these technologies can be applied to data-driven and
-        intelligent applications.
-      </p>
-
-      <img src="../images/siblings-pic.JPG" alt="Caroline Devin Nayara" />
-      <p>
-        Outside of coding, I value strong relationships and teamwork. I believe
-        that
-        <strong>trust, communication, and support</strong>
-        are important not in everyday life, but also when building effective
-        engineering teams.
-      </p>
+      <section class="closing">
+        <div class="wrap">
+          <h2>Hiring for a junior or full-stack role?</h2>
+          <p>
+            I'd be glad to talk through my work. I typically respond within 24
+            hours.
+          </p>
+          <div class="actions">
+            <a class="button" href="mailto:bhavsarparthd96@gmail.com"
+              >Email me</a
+            >
+            <a
+              href="documents/Devin Bhavsar Tech Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View my resume (PDF)</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Devin Bhavsar</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>&copy; 2026 Devin Bhavsar</p>
+        <nav aria-label="Profiles">
+          <a
+            href="https://github.com/Agent610"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/devin-bhavsar-9b4881b0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
     </footer>
-
-    <script src="../scripts/scripts.js"></script>
   </body>
 </html>

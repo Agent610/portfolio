@@ -3,181 +3,235 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects</title>
-    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Projects by Devin Bhavsar</title>
+    <meta
+      name="description"
+      content="Full-stack applications by Devin Bhavsar: News Explorer, GameSphere and WTWR."
+    />
+    <meta property="og:title" content="Projects by Devin Bhavsar" />
+    <meta
+      property="og:description"
+      content="Full-stack applications by Devin Bhavsar: News Explorer, GameSphere and WTWR."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://portfolio-six-lyart-83.vercel.app/images/professional-pic.jpeg"
+    />
+    <meta name="theme-color" content="#0f4a41" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <div class="navbar">
-        <div class="logo">Devin Bhavsar</div>
-
-        <nav class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="projects.html">Projects</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="index.html">Devin Bhavsar</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="projects.html" aria-current="page">Projects</a>
           <a href="experience.html">Experience</a>
-          <a href="documents.html">Documents</a>
+          <a href="about.html">About</a>
+          <a href="documents.html">Resume</a>
           <a href="contact.html">Contact</a>
         </nav>
       </div>
     </header>
 
-    <main>
-      <h1>Full-Stack Applications</h1>
-      <p>
-        A collection of full-stack applications demonstrating my experience building responsive user interfaces, backend services, RESTful APIs, authentication systems, database integrations, and external API integrations.
-      </p>
-
-      <!--News Explorer-->
-       <div class="project">
-        <h2>News Explorer | Full-Stack Application</h2>
-
-        <img src="images/News-Explorer.png" alt="News-Explorer Screenshot" />
-
-        <p>
-          A full-stack news application that allows users to create accounts,
-          authenticate securely, and manage personalized saved articles.
-          Built with separate frontend and backend applications.
+    <main id="main">
+      <div class="wrap page-head">
+        <h1>Projects</h1>
+        <p class="lede">
+          Full-stack applications covering responsive interfaces, REST APIs,
+          authentication and databases.
         </p>
+      </div>
 
-        <ul>
-          <li>
-            Developed the frontend using <strong>React and JavaScript</strong>,
-            implementing user registration, login, and application navigation.
-          </li>
-
-          <li>
-            Built a RESTful backend using
-            <strong>Node.js and Express</strong> to handle authentication
-            and article management.
-          </li>
-
-          <li>
-            Implemented secure authentication using
-            <strong>JWT and bcrypt</strong>, including protected API routes.
-          </li>
-
-          <li>
-            Integrated <strong>MongoDB and Mongoose</strong> to persist
-            user accounts and saved articles.
-          </li>
-
-          <li>
-            Implemented user-specific article ownership to ensure users
-            can only manage their own saved articles.
-          </li>
-
-          <li>
-            Deployed the frontend using <strong>Vercel</strong> and
-            the backend using <strong>Render</strong>.
-          </li>
-        </ul>
-
-        <div class="project-links">
-          <a href="https://news-explorer-tawny.vercel.app/"
-             target="_blank" rel="noopener noreferrer">
-            Live Application
-          </a>
-
-          <a href="https://github.com/Agent610/News-Explorer-Front"
-             target="_blank" rel="noopener noreferrer">
-            Frontend Code
-          </a>
-
-          <a href="https://github.com/Agent610/News-Explorer-Back"
-             target="_blank" rel="noopener noreferrer">
-            Backend Code
-          </a>
-        </div>
-
-        <!--GameSphere-->
-        <div class="project">
-          <h2>GameSphere | Full-Stack Gaming Social Application</h2>
-
-          <p><strong>Role:</strong>Project Lead & Frontend Developer</p>
-
-          <p>
-            A collaborative full-stack gaming social platform that connects gamers through social interactions, game discovery, personalized gaming libraries, and gaming news.
+      <div class="wrap">
+        <article class="project">
+          <h2>News Explorer</h2>
+          <p class="lede">
+            A news app where users create an account, sign in securely and
+            manage their own saved articles.
           </p>
+          <div class="actions">
+            <a
+              class="button"
+              href="https://news-explorer-tawny.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open the live app</a
+            >
+            <a
+              href="https://github.com/Agent610/News-Explorer-Front"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Frontend code</a
+            >
+            <a
+              href="https://github.com/Agent610/News-Explorer-Back"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Backend code</a
+            >
+          </div>
+          <img
+            class="shot"
+            src="images/News-Explorer.png"
+            width="1406"
+            height="718"
+            alt="News Explorer home page with a search box for finding news on any topic"
+          />
+          <div class="project-body">
+            <ul class="points">
+              <li>
+                Built the React frontend, including registration, login and
+                navigation.
+              </li>
+              <li>
+                Built a RESTful Node.js and Express backend for authentication
+                and article management.
+              </li>
+              <li>
+                Secured accounts with JWT and bcrypt, including protected API
+                routes.
+              </li>
+              <li>
+                Stored user accounts and saved articles in MongoDB with
+                Mongoose.
+              </li>
+              <li>
+                Enforced article ownership, so users can only manage their own
+                saved articles.
+              </li>
+            </ul>
+            <dl class="meta">
+              <dt>Status</dt>
+              <dd>Live on Vercel and Render</dd>
+              <dt>Built with</dt>
+              <dd>
+                React, JavaScript, Node.js, Express, MongoDB, Mongoose, JWT,
+                bcrypt
+              </dd>
+            </dl>
+          </div>
+        </article>
 
-          <ul>
-            <li>
-              Led a collaborative development team by coordinating task assignments, managing development progress, and overseeing frontend implementation.
-            </li>
-            <li>
-              Developed interactive user interfaces using <strong>React, JavaScript, HTML, and CSS</strong>, implementing authentication, user profiles, social feeds, and application navigation.
-            </li>
-            <li>
-              Integrated backend REST APIs to support user authentication, profile management, social interactions, game discovery, and personal game libraries, and wishlists.
-            </li>
-            <li>
-              Implemented and tested frontend functionality including user search, follow/unfollow interactions, likes, comments, game detail pages, and gaming news integration.
-            </li>
-          </ul>
-
-          <p>
-            <strong>Technologies:</strong>
-            React, JavaScript, HTML, CSS, React Router, REST APIs, Git, GitHub.
+        <article class="project">
+          <h2>GameSphere</h2>
+          <p class="lede">
+            A social platform where gamers connect, discover games, keep a
+            personal library and follow gaming news.
           </p>
+          <div class="project-body">
+            <ul class="points">
+              <li>
+                Led the development team: assigned tasks, tracked progress and
+                oversaw the frontend.
+              </li>
+              <li>
+                Built interfaces for authentication, user profiles, social feeds
+                and navigation.
+              </li>
+              <li>
+                Connected the frontend to REST APIs for accounts, profiles,
+                social features, game discovery, libraries and wishlists.
+              </li>
+              <li>
+                Implemented and tested user search, follows, likes, comments,
+                game detail pages and gaming news.
+              </li>
+            </ul>
+            <dl class="meta">
+              <dt>Role</dt>
+              <dd>Project lead and frontend developer</dd>
+              <dt>Status</dt>
+              <dd>In development</dd>
+              <dt>Built with</dt>
+              <dd>
+                React, React Router, JavaScript, HTML, CSS, REST APIs, Git
+              </dd>
+            </dl>
+          </div>
+          <div class="actions">
+            <a
+              href="https://github.com/Agent610/GameSphere"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View the code on GitHub</a
+            >
+          </div>
+        </article>
 
-          <p><strong>Project Status:</strong>In Development</p>
+        <article class="project">
+          <h2>WTWR (What to Wear)</h2>
+          <p class="lede">
+            An app that helps people manage their clothing and decide what to
+            wear based on the weather.
+          </p>
+          <div class="project-body">
+            <ul class="points">
+              <li>
+                Built the Node.js and Express server and its REST API routes.
+              </li>
+              <li>
+                Modeled users and clothing items in MongoDB with Mongoose.
+              </li>
+              <li>
+                Organized the server into routes, controllers and models to keep
+                the code clear.
+              </li>
+              <li>Tested the backend with Postman.</li>
+            </ul>
+            <dl class="meta">
+              <dt>Status</dt>
+              <dd>Backend complete, app in development</dd>
+              <dt>Built with</dt>
+              <dd>Node.js, Express, MongoDB, Mongoose, JavaScript, Postman</dd>
+            </dl>
+          </div>
+        </article>
+      </div>
 
-          <div class="project-links">
-            <a href="https://github.com/Agent610/GameSphere"
-            target="_blank"
-            rel="noopener noreferrer">
-            GitHub Repository
-            </a>
+      <section class="closing">
+        <div class="wrap">
+          <h2>Hiring for a junior or full-stack role?</h2>
+          <p>
+            I'd be glad to talk through my work. I typically respond within 24
+            hours.
+          </p>
+          <div class="actions">
+            <a class="button" href="mailto:bhavsarparthd96@gmail.com"
+              >Email me</a
+            >
+            <a
+              href="documents/Devin%20Bhavsar%20Generic%20Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View my resume (PDF)</a
+            >
           </div>
         </div>
-      </div>
-
-     <!--WTWR(What to Wear)-->
-     <div class="project">
-      <h2>WTWR(What To Wear) | Full-Stack Application</h2>
-
-      <p>
-        A full-stack application designed to help users manage clothing items and make weather-based clothing decisions.
-      </p>
-
-      <ul>
-        <li>
-          Built the backend server using <strong>Node.js and Express.js</strong> to handle application requests and API endpoints.
-        </li>
-        <li>
-          Implemented MongoDB data models using Mongoose to support user information and clothing item data.
-        </li>
-        <li>
-          Developed REST API routes and tested backend functionality using Postman.
-        </li>
-        <li>
-          Organized backend functionality using routes, controllers, and models to maintain clean, structured server-side code.
-        </li>
-      </ul>
-
-      <p>
-        <strong>Technologies:</strong>
-        Node.js, Express.js, MongoDB, Mongoose, JavaScript, Postman.
-      </p>
-
-      <p><strong>Project Status:</strong>In Development - Backend Completed</p>
-     </div>
-
-      </div>
-<!-- <div class="project">
-    <h2>More Projects Coming Soon</h2>
-    <p>
-      I’m currently working on new projects involving 
-      <strong>Python and Machine Learning</strong>. Check back soon for updates.
-    </p>
-  </div> -->
-
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Devin Bhavsar</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>&copy; 2026 Devin Bhavsar</p>
+        <nav aria-label="Profiles">
+          <a
+            href="https://github.com/Agent610"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/devin-bhavsar-9b4881b0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
     </footer>
-
-    <script src="../scripts/scripts.js"></script>
   </body>
 </html>

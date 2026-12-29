@@ -1,52 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,  initial-scale=1.0" />
-    <title>Devin Bhavsar</title>
-    <link rel="stylesheet" href="../css/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devin Bhavsar, Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Full-stack software engineer focused on backend and API development with React, TypeScript, Node.js, Express and MongoDB."
+    />
+    <meta
+      property="og:title"
+      content="Devin Bhavsar, Full-Stack Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Full-stack software engineer focused on backend and API development with React, TypeScript, Node.js, Express and MongoDB."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://portfolio-six-lyart-83.vercel.app/images/professional-pic.jpeg"
+    />
+    <meta name="theme-color" content="#0f4a41" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <div class="navbar">
-        <div class="logo">Devin Bhavsar</div>
-
-      <nav>
-        <div class="nav-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="index.html">Devin Bhavsar</a>
+        <nav class="site-nav" aria-label="Main">
           <a href="projects.html">Projects</a>
           <a href="experience.html">Experience</a>
-          <a href="documents.html">Documents</a>
+          <a href="about.html">About</a>
+          <a href="documents.html">Resume</a>
           <a href="contact.html">Contact</a>
-        </div>
         </nav>
+      </div>
     </header>
 
-    <main>
-      <h1>Full-Stack Software Engineer | Backend & API Development</h1>
-      
-      <p>
-   I build responsive, scalable web applications using 
-    <strong>React, TypeScript, Node.js, Express, and MongoDB</strong>. 
-    I focus on developing clean user interfaces, designing RESTful APIs, 
-    and delivering full-stack solutions from concept to deployment.
-      </p>
-      
-      <p>
-         With a strong foundation in modern web development, I focus on writing 
-    maintainable code and creating seamless user experiences. I’m currently 
-    expanding my skill set into <strong>Python and Artificial Intelligence</strong> 
-    to explore more data-driven and intelligent applications.
-      </p>
-      
-      <img src="../images/professional-pic.jpeg" alt="Devin Bhavsar" />
+    <main id="main">
+      <section class="wrap hero">
+        <div>
+          <h1>
+            Full-stack software engineer focused on backend and API development
+          </h1>
+          <p>
+            I'm Devin. I build web applications from concept to deployment: the
+            interface people use, the REST API behind it, and the database
+            underneath.
+          </p>
+          <div class="actions">
+            <a class="button" href="projects.html">See my projects</a>
+            <a
+              href="documents/Devin%20Bhavsar%20Generic%20Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View my resume (PDF)</a
+            >
+          </div>
+        </div>
+        <img
+          src="images/professional-pic.jpeg"
+          width="480"
+          height="640"
+          alt="Devin Bhavsar"
+        />
+      </section>
+
+      <div class="wrap">
+        <dl class="facts">
+          <div>
+            <dt>Looking for</dt>
+            <dd>Junior or full-stack software engineer roles</dd>
+          </div>
+          <div>
+            <dt>Works with</dt>
+            <dd>React, TypeScript, Node.js, Express, MongoDB</dd>
+          </div>
+          <div>
+            <dt>Now learning</dt>
+            <dd>Python and machine learning</dd>
+          </div>
+        </dl>
+      </div>
+
+      <section class="wrap section featured">
+        <div>
+          <h2>News Explorer</h2>
+          <p>
+            A full-stack news app where readers create an account, search the
+            news and keep their own library of saved articles. The frontend runs
+            on Vercel and the backend on Render.
+          </p>
+          <div class="actions">
+            <a
+              class="button"
+              href="https://news-explorer-tawny.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Open the live app</a
+            >
+            <a
+              href="https://github.com/Agent610/News-Explorer-Front"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Frontend code</a
+            >
+            <a
+              href="https://github.com/Agent610/News-Explorer-Back"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Backend code</a
+            >
+          </div>
+        </div>
+        <img
+          class="shot"
+          src="images/News-Explorer.png"
+          width="1406"
+          height="718"
+          alt="News Explorer home page with a search box for finding news on any topic"
+        />
+      </section>
+
+      <section class="path">
+        <div class="wrap">
+          <h2>What happens when a reader saves an article</h2>
+          <p>I built each step of this in News Explorer, front to back.</p>
+          <ol>
+            <li>
+              <h3>React</h3>
+              <p>A signed-in reader saves an article from the interface.</p>
+            </li>
+            <li>
+              <h3>JWT check</h3>
+              <p>A protected route confirms who is making the request.</p>
+            </li>
+            <li>
+              <h3>Express API</h3>
+              <p>
+                The article is tied to its owner, so only they can manage it.
+              </p>
+            </li>
+            <li>
+              <h3>MongoDB</h3>
+              <p>Mongoose stores the article with the reader's account.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <h2>Recent experience</h2>
+        <div class="rows">
+          <div class="row">
+            <p>July 2025 to present</p>
+            <div>
+              <h3>Independent Software Engineer</h3>
+              <p>
+                Building responsive web applications, backend services and REST
+                APIs.
+              </p>
+            </div>
+          </div>
+          <div class="row">
+            <p>January to March 2026</p>
+            <div>
+              <h3>Software Engineering Extern, Nexus Partner Pipeline C7</h3>
+              <p>
+                Built a dashboard in React, TypeScript and Tailwind CSS on an
+                Agile team.
+              </p>
+            </div>
+          </div>
+          <div class="row">
+            <p>December 2024 to present</p>
+            <div>
+              <h3>Volunteer Software Engineering Tutor, TripleTen</h3>
+              <p>
+                Mentoring students in React, JavaScript, backend APIs and
+                databases.
+              </p>
+            </div>
+          </div>
+        </div>
+        <p><a href="experience.html">Read the full experience</a></p>
+      </section>
+
+      <section class="closing">
+        <div class="wrap">
+          <h2>Hiring for a junior or full-stack role?</h2>
+          <p>
+            I'd be glad to talk through my work. I typically respond within 24
+            hours.
+          </p>
+          <div class="actions">
+            <a class="button" href="mailto:bhavsarparthd96@gmail.com"
+              >Email me</a
+            >
+            <a
+              href="documents/Devin%20Bhavsar%20Generic%20Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View my resume (PDF)</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Devin Bhavsar</p>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>&copy; 2026 Devin Bhavsar</p>
+        <nav aria-label="Profiles">
+          <a
+            href="https://github.com/Agent610"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/devin-bhavsar-9b4881b0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
     </footer>
-
-    <script src="../scripts/scripts.js"></script>
   </body>
 </html>
